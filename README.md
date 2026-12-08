@@ -95,12 +95,12 @@ We should however be cautious and take the following into account:
 
 - Publication reporting delays: For more recent papers, some authors may have submitted their publication information to UK Biobank but the information is not yet available in the public-facing publications catalogue.
 
-- Failure to report publications or acknowledge UKB: Some papers may be part of a legitimatly-approved UK Biobank project but the authors overlooked informing UK Biobank about their publication and/or stating the application number within the acknowledgements section.
+- Failure to report publications or acknowledge UKB: Some papers may be part of a legitimately-approved UK Biobank project but the authors overlooked informing UK Biobank about their publication and/or stating the application number within the acknowledgements section.
   However, the UKB Material Transfer Agreement (MTA) requires researchers to submit resulting publications to UKB and appropriately acknowledge the use of UKB data, including the relevant application number.
 
 - Data incompleteness in the public UKB catalogue: The UKB website states that publications included in the publications catalogue on their website are "those publications resulting directly from UK Biobank approved projects".
   There are some papers in the UK Biobank publications catalogue with a publication number but no associated application number.
-  Can we therefore to assume that these papers are the result of an approved application but that the information contained in publicly-accessible UK Biobank publications catalogue is incomplete.
+  Can we therefore assume that these papers are the result of an approved application but that the information contained in the UKB publications catalogue is incomplete? 
 
 - The issue is not geographically restricted: Failure to include a valid UKB application ID in a publication is not limited to researchers from a particular country or institution.
 
