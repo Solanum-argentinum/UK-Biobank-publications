@@ -76,7 +76,7 @@ The search identified the following:
 
 The high proportion of papers without UKB application Ids that are Mendelian randomisation studies is notable.
 Studies of UKB data using this method, particularly two-sample Mendelian randomisation analyses, are renowned for being paper mill-esque publications that perform secondary analyses of published summary data.
-As such it is likely that these publications did not directly analyse participant-level UKB data directly and as such did not require a UKB application.
+As such it is likely that these publications did not analyse participant-level UKB data directly and as such did not require a UKB application.
 It does however raise questions about research integrity and publication practices associated with ‘publish or perish’ culture.
 
 The results of this further analysis are available in: 5GH_UKB_Supporting_Information_2_sample.csv
