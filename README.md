@@ -45,7 +45,7 @@ The search identified the following:
 
 The results of this updated further analysis are available in: OSF-pilot-study-October2025_PreReg_Updated_Dec2026.csv
 
-## Study 2: 5GH Foundation (2026) Reference: 5GH Foundation.
+## Study 2: 5GH Foundation (2026) 
 
 **Reference:** 53.7% UK Biobank Studies from China Do Not Disclose the Application IDs.
 <https://web.archive.org/web/20261206185722/http://www.5gh.org.cn/Report/2026/000020.R2.html>
